@@ -189,6 +189,22 @@ export const notizieIngestite: NewsArticle[] = [
     "published_at": "2026-11-21T14:24:08.893Z"
   },
   {
+    "id": "notizia-noisiamolescuole-ad-anzio-e-nettuno-il-pnrr-investe-in-innov-mim",
+    "title": "#NoiSiamoLeScuole: ad Anzio e Nettuno il PNRR (Piano Nazionale di Ripresa e Resilienza) investe in innovazione e formazione",
+    "category": "Formazione",
+    "deadline_date": null,
+    "summary_points": [
+      "Cosa cambia: Aggiornarsi e formarsi conviene: è online un’opportunità dedicata al personale scolastico.",
+      "Chi riguarda: docenti, personale ATA (personale Amministrativo, Tecnico e Ausiliario) e dirigenti.",
+      "Cosa devi fare: Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto."
+    ],
+    "content_html": "<p>Aggiornarsi e formarsi conviene: è online un’opportunità dedicata al personale scolastico «#NoiSiamoLeScuole: ad Anzio e Nettuno il PNRR (Piano Nazionale di Ripresa e Resilienza) investe in innovazione e formazione». Cosa cambia in pratica e a chi serve è spiegato qui sopra; nel <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-ad-anzio-e-nettuno-il-pnrr-investe-in-innovazione-e-formazione\" target=\"_blank\" rel=\"noopener noreferrer\">documento ufficiale</a> trovi condizioni, requisiti e decorrenza.</p>\n    <p>Riguarda docenti, personale ATA (personale Amministrativo, Tecnico e Ausiliario) e dirigenti. La formazione incide su punteggi, competenze e percorsi di crescita: verifica subito i requisiti d’accesso, la durata e le modalità di iscrizione prima che i posti o i termini si esauriscano.</p>\n    <p>Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto. Fonte ufficiale: <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-ad-anzio-e-nettuno-il-pnrr-investe-in-innovazione-e-formazione\" target=\"_blank\" rel=\"noopener noreferrer\">apri l'avviso ufficiale</a>.</p>",
+    "official_source_url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-ad-anzio-e-nettuno-il-pnrr-investe-in-innovazione-e-formazione",
+    "official_pdf_url": null,
+    "relevance_score": 78,
+    "published_at": "2026-12-05T15:21:16.792Z"
+  },
+  {
     "id": "notizia-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-mim",
     "title": "#NoiSiamoLeScuole: in Umbria interventi di edilizia scolastica e Scuola 4.0 trasformano quattro istituti in scuole per il futuro",
     "category": "PNRR",
