@@ -219,5 +219,21 @@ export const notizieIngestite: NewsArticle[] = [
     "official_pdf_url": null,
     "relevance_score": 78,
     "published_at": "2026-12-05T15:21:16.792Z"
+  },
+  {
+    "id": "notizia-noisiamolescuole-in-provincia-di-parma-grazie-al-pnrr-una-nu-mim",
+    "title": "#NoiSiamoLeScuole: in provincia di Parma grazie al PNRR (Piano Nazionale di Ripresa e Resilienza) una nuova scuola nel verde e campus innovativi per la formazione",
+    "category": "Formazione",
+    "deadline_date": null,
+    "summary_points": [
+      "Cosa cambia: Aggiornarsi e formarsi conviene: è online un’opportunità dedicata al personale scolastico.",
+      "Chi riguarda: docenti, personale ATA (personale Amministrativo, Tecnico e Ausiliario) e dirigenti.",
+      "Cosa devi fare: Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto."
+    ],
+    "content_html": "<p>Aggiornarsi e formarsi conviene: è online un’opportunità dedicata al personale scolastico «#NoiSiamoLeScuole: in provincia di Parma grazie al PNRR (Piano Nazionale di Ripresa e Resilienza) una nuova scuola nel verde e campus innovativi per la formazione». Cosa cambia in pratica e a chi serve è spiegato qui sopra; nel <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-provincia-di-parma-grazie-al-pnrr-una-nuova-scuola-nel-verde-e-campus-innovativi-per-la-formazione\" target=\"_blank\" rel=\"noopener noreferrer\">documento ufficiale</a> trovi condizioni, requisiti e decorrenza.</p>\n    <p>Riguarda docenti, personale ATA (personale Amministrativo, Tecnico e Ausiliario) e dirigenti. La formazione incide su punteggi, competenze e percorsi di crescita: verifica subito i requisiti d’accesso, la durata e le modalità di iscrizione prima che i posti o i termini si esauriscano.</p>\n    <p>Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto. Fonte ufficiale: <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-provincia-di-parma-grazie-al-pnrr-una-nuova-scuola-nel-verde-e-campus-innovativi-per-la-formazione\" target=\"_blank\" rel=\"noopener noreferrer\">apri l'avviso ufficiale</a>.</p>",
+    "official_source_url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-provincia-di-parma-grazie-al-pnrr-una-nuova-scuola-nel-verde-e-campus-innovativi-per-la-formazione",
+    "official_pdf_url": null,
+    "relevance_score": 78,
+    "published_at": "2026-12-13T21:03:45.037Z"
   }
 ];
