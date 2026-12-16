@@ -22,6 +22,22 @@ import type { NewsArticle } from '../types';
 /** Notizie reali ingressate dalle fonti ufficiali NAZIONALI (MIM, Gazzetta Ufficiale, ARAN). */
 export const notizieIngestite: NewsArticle[] = [
   {
+    "id": "notizia-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-mim",
+    "title": "#NoiSiamoLeScuole: in Umbria interventi di edilizia scolastica e Scuola 4.0 trasformano quattro istituti in scuole per il futuro",
+    "category": "PNRR",
+    "deadline_date": null,
+    "summary_points": [
+      "Cosa cambia: Ci sono novità che ridisegnano l’organizzazione e le risorse delle scuole: è stato pubblicato.",
+      "Chi riguarda: il personale scolastico e gli istituti.",
+      "Cosa devi fare: Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto."
+    ],
+    "content_html": "<p>Ci sono novità che ridisegnano l’organizzazione e le risorse delle scuole: è stato pubblicato «#NoiSiamoLeScuole: in Umbria interventi di edilizia scolastica e Scuola 4.0 trasformano quattro istituti in scuole per il futuro». Cosa cambia in pratica e a chi serve è spiegato qui sopra; nel <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro\" target=\"_blank\" rel=\"noopener noreferrer\">documento ufficiale</a> trovi condizioni, requisiti e decorrenza.</p>\n    <p>Riguarda il personale scolastico e gli istituti. Si tratta di decisioni che incidono direttamente su organici, orari e operatività quotidiana: leggerle adesso ti permette di capire in anticipo cosa cambia nella tua scuola.</p>\n    <p>Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto. Fonte ufficiale: <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro\" target=\"_blank\" rel=\"noopener noreferrer\">apri l'avviso ufficiale</a>.</p>",
+    "official_source_url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro",
+    "official_pdf_url": null,
+    "relevance_score": 80,
+    "published_at": "2026-11-30T18:41:24.355Z"
+  },
+  {
     "id": "notizia-noisiamolescuole-pnrr-in-lombardia-due-progetti-per-il-futur-mim",
     "title": "#NoiSiamoLeScuole: PNRR (Piano Nazionale di Ripresa e Resilienza), in Lombardia due progetti per il futuro, tra tecnologia e sostenibilità",
     "category": "PNRR",
@@ -187,22 +203,6 @@ export const notizieIngestite: NewsArticle[] = [
     "official_pdf_url": null,
     "relevance_score": 95,
     "published_at": "2026-06-15T00:00:00.000Z"
-  },
-  {
-    "id": "notizia-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-mim",
-    "title": "#NoiSiamoLeScuole: in Umbria interventi di edilizia scolastica e Scuola 4.0 trasformano quattro istituti in scuole per il futuro",
-    "category": "PNRR",
-    "deadline_date": null,
-    "summary_points": [
-      "Cosa cambia: Ci sono novità che ridisegnano l’organizzazione e le risorse delle scuole: è stato pubblicato.",
-      "Chi riguarda: il personale scolastico e gli istituti.",
-      "Cosa devi fare: Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto."
-    ],
-    "content_html": "<p>Ci sono novità che ridisegnano l’organizzazione e le risorse delle scuole: è stato pubblicato «#NoiSiamoLeScuole: in Umbria interventi di edilizia scolastica e Scuola 4.0 trasformano quattro istituti in scuole per il futuro». Cosa cambia in pratica e a chi serve è spiegato qui sopra; nel <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro\" target=\"_blank\" rel=\"noopener noreferrer\">documento ufficiale</a> trovi condizioni, requisiti e decorrenza.</p>\n    <p>Riguarda il personale scolastico e gli istituti. Si tratta di decisioni che incidono direttamente su organici, orari e operatività quotidiana: leggerle adesso ti permette di capire in anticipo cosa cambia nella tua scuola.</p>\n    <p>Le modalità operative e i requisiti sono quelli fissati dal documento ufficiale linkato qui sotto. Fonte ufficiale: <a href=\"https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro\" target=\"_blank\" rel=\"noopener noreferrer\">apri l'avviso ufficiale</a>.</p>",
-    "official_source_url": "https://www.mim.gov.it/web/guest/-/-noisiamolescuole-in-umbria-interventi-di-edilizia-scolastica-e-scuola-4-0-trasformano-quattro-istituti-in-scuole-per-il-futuro",
-    "official_pdf_url": null,
-    "relevance_score": 80,
-    "published_at": "2026-11-30T18:41:24.355Z"
   },
   {
     "id": "notizia-noisiamolescuole-ad-anzio-e-nettuno-il-pnrr-investe-in-innov-mim",
